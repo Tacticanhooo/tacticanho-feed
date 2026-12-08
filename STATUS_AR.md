@@ -1,5 +1,5 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-08 17:29 بتوقيت القاهرة (استغرق 57 ثانية)
+- **آخر تشغيل:** 2026-12-08 21:35 بتوقيت القاهرة (استغرق 54 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
@@ -516,7 +516,6 @@
 | UCL | Veton Berisha | Viking | 250022815 | نعم |
 | UCL | Thiago Almada | Atlético Madrid | 250181747 | نعم |
 | UCL | Arthur Vermeeren | RB Leipzig | 250166930 | نعم |
-| UCL | Wojciech Szczęsny | Barcelona | 108501 | نعم |
 | UCL | Matthias Hartl | LASK | 250223432 | نعم |
 | UCL | Giannis Konstantelias | Borussia Dortmund | 250124451 | نعم |
 | UCL | Nick D'Agostino | Viking | 250210009 | نعم |
@@ -534,6 +533,7 @@
 | UCL | Arijon Ibrahimović | Bayern München | 250139387 | نعم |
 | UCL | Luigi Cherubini | Roma | 250181160 | نعم |
 | UCL | André Miranda | FC Porto | 250193624 | نعم |
+| UCL | Wojciech Szczęsny | Barcelona | 108501 | نعم |
 | UCL | Jordan Bos | Feyenoord | 250192004 | نعم |
 | UCL | Bastian Assomo | Bayern München | 250224184 | نعم |
 | UCL | Jesse Bisiwu | Barcelona | 250194007 | نعم |
@@ -819,8 +819,8 @@
 | UCL | Marcus Bettinelli | Manchester City | 250011491 | نعم |
 | UCL | Dominik Livaković | Barcelona | 250042625 | نعم |
 | UCL | Maximilian Herwerth | VfB Stuttgart | 250199540 | نعم |
-| UCL | Vince Osuji | Club Brugge | 250205712 | نعم |
 | UCL | Oleksandr Karavaiev | Shakhtar Donetsk | 250004740 | نعم |
+| UCL | Vince Osuji | Club Brugge | 250205712 | نعم |
 | UCL | Adamo Nagalo | PSV Eindhoven | 250187793 | نعم |
 | UCL | Anders Bærtelsen | Viking | 250103898 | نعم |
 | UCL | Yusuf Kahraman | Galatasaray | 250206683 | نعم |
