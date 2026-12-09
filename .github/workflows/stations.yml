@@ -1,20 +1,19 @@
 name: Stations
 on:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"
+    - cron: "5 * * * *"
   workflow_dispatch:
     inputs:
       league:
-        description: "EPL or ROSHN"
-        required: true
+        description: "League"
+        type: choice
+        options: ["EPL", "ROSHN"]
         default: "EPL"
       only:
-        description: "Station size to count"
-        required: true
-        default: "100000"
+        description: "Station size (10 or more)"
+        default: "1000"
       sample:
-        description: "Read every Nth squad"
-        required: true
+        description: "Every Nth squad"
         default: "1"
 permissions:
   contents: write
@@ -24,7 +23,7 @@ concurrency:
 jobs:
   stations:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -38,42 +37,57 @@ jobs:
           curl -fsSL "https://tacticanho.vercel.app/stations/crawl-stations.mjs" -o "$RUNNER_TEMP/crawl-stations.mjs"
           head -n 1 "$RUNNER_TEMP/crawl-stations.mjs" | grep -q '^#!/usr/bin/env node'
           node --check "$RUNNER_TEMP/crawl-stations.mjs"
-      - name: EPL 1k and 10k every squad
+      - name: Gate
+        id: gate
         if: github.event_name == 'schedule'
         continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league EPL --max 10000 --out stations/EPL.json
-      - name: EPL 100k one percent
-        if: github.event_name == 'schedule'
-        continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league EPL --only 100000 --max 100000 --pages-step 100 --out stations/EPL.json
-      - name: EPL 500k one percent
-        if: github.event_name == 'schedule'
-        continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league EPL --only 500000 --max 500000 --pages-step 100 --out stations/EPL.json
-      - name: EPL 1M one percent
-        if: github.event_name == 'schedule'
-        continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league EPL --only 1000000 --max 1000000 --pages-step 100 --out stations/EPL.json
-      - name: EPL 2M one percent
-        if: github.event_name == 'schedule'
-        continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league EPL --only 2000000 --max 2000000 --pages-step 100 --out stations/EPL.json
-      - name: ROSHN 20k every squad
-        if: github.event_name == 'schedule'
-        continue-on-error: true
+        timeout-minutes: 70
+        run: |
+          set -uo pipefail
+          S="$RUNNER_TEMP/crawl-stations.mjs"
+          e=$(node "$S" --league EPL --check --wait-max 30) || { echo "::warning::EPL check failed"; e=run; }
+          echo "epl=$e" >> "$GITHUB_OUTPUT"
+          r=$(node "$S" --league ROSHN --check --wait-max 30) || { echo "::warning::ROSHN check failed"; r=run; }
+          echo "roshn=$r" >> "$GITHUB_OUTPUT"
+          echo "EPL $e, ROSHN $r"
+      - name: EPL ladder
+        if: github.event_name == 'schedule' && steps.gate.outputs.epl != 'skip'
+        run: |
+          set -uo pipefail
+          S="$RUNNER_TEMP/crawl-stations.mjs"
+          O=stations/EPL.json
+          fail=0
+          node "$S" --league EPL --max 10000 --out "$O" || { echo "::error::EPL 1k-10k failed"; fail=1; }
+          for n in 100000 500000 1000000 2000000; do
+            node "$S" --league EPL --only $n --max $n --pages-step 100 --out "$O" || { echo "::error::EPL $n failed"; fail=1; }
+          done
+          exit $fail
+      - name: ROSHN ladder
+        if: "!cancelled() && github.event_name == 'schedule' && steps.gate.outputs.roshn != 'skip'"
         run: node "$RUNNER_TEMP/crawl-stations.mjs" --league ROSHN --max 20000 --out stations/ROSHN.json
       - name: Count one station on demand
         if: github.event_name == 'workflow_dispatch'
-        continue-on-error: true
-        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league "${{ inputs.league }}" --only "${{ inputs.only }}" --max "${{ inputs.only }}" --sample "${{ inputs.sample }}" --force
-      - name: Save the numbers
+        env:
+          LEAGUE: ${{ inputs.league }}
+          ONLY: ${{ inputs.only }}
+          SAMPLE: ${{ inputs.sample }}
         run: |
+          node "$RUNNER_TEMP/crawl-stations.mjs" --league "$LEAGUE" --only "$ONLY" --max "$ONLY" --sample "$SAMPLE" --force
+      - name: Save the numbers
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ ! -d stations ]; then
+            echo "no stations folder"
+            exit 0
+          fi
           git config user.name "stations-bot"
           git config user.email "actions@users.noreply.github.com"
           git add stations
           if git diff --staged --quiet; then
             echo "nothing changed"
-          else
-            git commit -m "stations: round update"
-            git push
+            exit 0
           fi
+          git commit -m "stations: round update"
+          git pull --rebase --autostash
+          git push
