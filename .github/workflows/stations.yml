@@ -1,20 +1,12 @@
 name: Stations
 on:
   schedule:
-    - cron: "5 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
-      league:
-        description: "League"
-        type: choice
-        options: ["EPL", "ROSHN"]
-        default: "EPL"
-      only:
-        description: "Station size (10 or more)"
-        default: "1000"
-      sample:
-        description: "Every Nth squad"
-        default: "1"
+      league: {description: "EPL or ROSHN", default: "EPL"}
+      only: {description: "Station size, 10 or more", default: "1000"}
+      sample: {description: "Every Nth squad", default: "1"}
 permissions:
   contents: write
 concurrency:
@@ -41,13 +33,12 @@ jobs:
         id: gate
         if: github.event_name == 'schedule'
         continue-on-error: true
-        timeout-minutes: 70
+        timeout-minutes: 45
         run: |
-          set -uo pipefail
           S="$RUNNER_TEMP/crawl-stations.mjs"
-          e=$(node "$S" --league EPL --check --wait-max 30) || { echo "::warning::EPL check failed"; e=run; }
+          e=$(node "$S" --league EPL --check --wait-max 30 || echo skip)
+          r=$(node "$S" --league ROSHN --check --wait-max 30 || echo skip)
           echo "epl=$e" >> "$GITHUB_OUTPUT"
-          r=$(node "$S" --league ROSHN --check --wait-max 30) || { echo "::warning::ROSHN check failed"; r=run; }
           echo "roshn=$r" >> "$GITHUB_OUTPUT"
           echo "EPL $e, ROSHN $r"
       - name: EPL ladder
@@ -57,37 +48,26 @@ jobs:
           S="$RUNNER_TEMP/crawl-stations.mjs"
           O=stations/EPL.json
           fail=0
-          node "$S" --league EPL --max 10000 --out "$O" || { echo "::error::EPL 1k-10k failed"; fail=1; }
+          node "$S" --league EPL --max 10000 --out "$O" || fail=1
           for n in 100000 500000 1000000 2000000; do
-            node "$S" --league EPL --only $n --max $n --pages-step 100 --out "$O" || { echo "::error::EPL $n failed"; fail=1; }
+            node "$S" --league EPL --only $n --max $n --pages-step 100 --out "$O" || fail=1
           done
           exit $fail
       - name: ROSHN ladder
-        if: "!cancelled() && github.event_name == 'schedule' && steps.gate.outputs.roshn != 'skip'"
+        if: github.event_name == 'schedule' && steps.gate.outputs.roshn != 'skip'
         run: node "$RUNNER_TEMP/crawl-stations.mjs" --league ROSHN --max 20000 --out stations/ROSHN.json
       - name: Count one station on demand
         if: github.event_name == 'workflow_dispatch'
-        env:
-          LEAGUE: ${{ inputs.league }}
-          ONLY: ${{ inputs.only }}
-          SAMPLE: ${{ inputs.sample }}
-        run: |
-          node "$RUNNER_TEMP/crawl-stations.mjs" --league "$LEAGUE" --only "$ONLY" --max "$ONLY" --sample "$SAMPLE" --force
+        run: node "$RUNNER_TEMP/crawl-stations.mjs" --league "${{ inputs.league }}" --only "${{ inputs.only }}" --max "${{ inputs.only }}" --sample "${{ inputs.sample }}" --out "stations/${{ inputs.league }}.json" --force
       - name: Save the numbers
-        if: always()
         run: |
-          set -euo pipefail
-          if [ ! -d stations ]; then
-            echo "no stations folder"
-            exit 0
-          fi
           git config user.name "stations-bot"
           git config user.email "actions@users.noreply.github.com"
           git add stations
           if git diff --staged --quiet; then
             echo "nothing changed"
-            exit 0
+          else
+            git commit -m "stations: round update"
+            git pull --rebase --autostash
+            git push
           fi
-          git commit -m "stations: round update"
-          git pull --rebase --autostash
-          git push
