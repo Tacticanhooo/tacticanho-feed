@@ -1,5 +1,5 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-09 02:06 بتوقيت القاهرة (استغرق 91 ثانية)
+- **آخر تشغيل:** 2026-12-09 06:10 بتوقيت القاهرة (استغرق 57 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
@@ -8,7 +8,7 @@
 | ROSHN | 124 | 124 | 0 | 719 | تم بنجاح |
 | UCL | 99 | 99 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 854
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 849
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -558,7 +558,6 @@
 | UCL | Erawan Garnier | Lens | 250202843 | نعم |
 | UCL | Pau Cabanes | Villarreal | 250163574 | نعم |
 | UCL | Cyril Ngonge | Napoli | 250102420 | نعم |
-| UCL | Andrej Vasovic | Club Brugge | 250184377 | نعم |
 | UCL | Mamadou Sangaré | Lens | 250197453 | نعم |
 | UCL | Justin Diehl | VfB Stuttgart | 250139044 | نعم |
 | UCL | Gabriel Veron | FC Porto | 250174943 | نعم |
@@ -604,7 +603,6 @@
 | UCL | Marius Broholm | Lille | 250159556 | نعم |
 | UCL | Viggo Gebel | RB Leipzig | 250189610 | نعم |
 | UCL | Giovanni Leoni | Liverpool | 250203207 | نعم |
-| UCL | Luke Shaw | Manchester United | 250042705 | نعم |
 | UCL | Jeremy Monga | Manchester City | 250206102 | نعم |
 | UCL | Marian Shved | Shakhtar Donetsk | 250082625 | نعم |
 | UCL | Shiloh 't Zand | Feyenoord | 250133014 | نعم |
@@ -618,14 +616,12 @@
 | UCL | Danylo Ihnatenko | Slovan Bratislava | 250121132 | نعم |
 | UCL | Younes Lachaab | Sabah FK | 250201731 | نعم |
 | UCL | Jack Fletcher | Manchester United | 250177777 | نعم |
-| UCL | Domagoj Vida | AEK Athens | 108567 | نعم |
 | UCL | Daniel Bassi | Bodø/Glimt | 250186054 | نعم |
 | UCL | Simon Mignolet | Club Brugge | 98078 | نعم |
 | UCL | Necati Yançel | Galatasaray | 250206687 | نعم |
 | UCL | Levi Monsen Yeboah | Bodø/Glimt | 250213128 | نعم |
 | UCL | Erling Eliassen | Bodø/Glimt | 250213099 | نعم |
 | UCL | Jonas Ilk | LASK | 250184494 | نعم |
-| UCL | Tyler Fletcher | Manchester United | 250182726 | نعم |
 | UCL | Chema Andrés | VfB Stuttgart | 250176533 | نعم |
 | UCL | Kevin Khan | Feyenoord | 250199588 | نعم |
 | UCL | Anel Ahmedhodžić | Feyenoord | 250076489 | نعم |
@@ -648,7 +644,6 @@
 | UCL | Lynnt Audoor | Club Brugge | 250130405 | نعم |
 | UCL | Tian Koren | Club Brugge | 250201806 | نعم |
 | UCL | Cisse Sandra | Club Brugge | 250135248 | نعم |
-| UCL | Reiss Nelson | Feyenoord | 250077450 | نعم |
 | UCL | Christopher Olivier | VfB Stuttgart | 250199543 | نعم |
 | UCL | Ricardo Mangas | Sporting CP | 250077643 | نعم |
 | UCL | Luca Dahl Tomasson | Feyenoord | 250218024 | نعم |
