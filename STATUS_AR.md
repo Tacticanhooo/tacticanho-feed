@@ -1,12 +1,12 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-09 14:47 بتوقيت القاهرة (استغرق 51 ثانية)
+- **آخر تشغيل:** 2026-12-10 00:31 بتوقيت القاهرة (استغرق 60 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 140 | 140 | 0 | 679 | تم بنجاح |
 | ROSHN | 124 | 124 | 0 | 719 | تم بنجاح |
-| UCL | 99 | 99 | 0 | 1177 | تم بنجاح |
+| UCL | 101 | 101 | 0 | 1177 | تم بنجاح |
 
 ## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 849
 | البطولة | اللاعب | الفريق | official_id | placeholder |
@@ -465,122 +465,122 @@
 | ROSHN | Mathys de Carvalho Soares | Al Diriyah | 696 | نعم |
 | ROSHN | Mansour Hibatullah Al Sibyani | Al Diriyah | 705 | نعم |
 | UCL | Hugo Ekitiké | Liverpool | 250144643 | نعم |
-| UCL | Omar Marmoush | Manchester City | 250139217 | نعم |
-| UCL | Gabriel Martinelli | Arsenal | 250134304 | نعم |
 | UCL | Ollie Watkins | Aston Villa | 250150887 | نعم |
+| UCL | Gabriel Martinelli | Arsenal | 250134304 | نعم |
+| UCL | Omar Marmoush | Manchester City | 250139217 | نعم |
 | UCL | Marco Asensio | Fenerbahçe | 250080570 | نعم |
 | UCL | Rodrygo | Real Madrid | 250132829 | نعم |
-| UCL | Brian Madjo | Aston Villa | 250196023 | نعم |
-| UCL | Giorgi Kochorashvili | Sporting CP | 250088810 | نعم |
 | UCL | Nuno Santos | Sporting CP | 250064482 | نعم |
-| UCL | Artem Dovbyk | Roma | 250100997 | نعم |
-| UCL | Hamza Abdelkarim | Barcelona | 250221011 | نعم |
+| UCL | Giorgi Kochorashvili | Sporting CP | 250088810 | نعم |
+| UCL | Brian Madjo | Aston Villa | 250196023 | نعم |
+| UCL | Ahmed Kutucu | Galatasaray | 250121000 | نعم |
+| UCL | Savinho | Manchester City | 250174822 | نعم |
 | UCL | Álvaro Morata | Como | 250024456 | نعم |
+| UCL | Artem Dovbyk | Roma | 250100997 | نعم |
 | UCL | Federico Chiesa | Liverpool | 250090398 | نعم |
-| UCL | Tijjani Reijnders | Manchester City | 250121294 | نعم |
 | UCL | Couhaib Driouech | PSV Eindhoven | 250197264 | نعم |
 | UCL | Pedro Gonçalves | Sporting CP | 250143328 | نعم |
 | UCL | Davide Frattesi | Inter | 250088150 | نعم |
-| UCL | Ahmed Kutucu | Galatasaray | 250121000 | نعم |
-| UCL | Savinho | Manchester City | 250174822 | نعم |
-| UCL | Johan Bakayoko | RB Leipzig | 250130406 | نعم |
-| UCL | Matias Fernandez-Pardo | Lille | 250166916 | نعم |
-| UCL | Félix Correia | Lille | 250106764 | نعم |
-| UCL | Eguinaldo | Shakhtar Donetsk | 250187759 | نعم |
-| UCL | Talisca | Fenerbahçe | 250075767 | نعم |
-| UCL | Jerdy Schouten | PSV Eindhoven | 250172787 | نعم |
+| UCL | Hamza Abdelkarim | Barcelona | 250221011 | نعم |
+| UCL | Tijjani Reijnders | Manchester City | 250121294 | نعم |
+| UCL | Roony Bardghji | Barcelona | 250165617 | نعم |
 | UCL | William Saliba | Arsenal | 250127439 | نعم |
 | UCL | Gabriel Carvalho | Shakhtar Donetsk | 250224147 | نعم |
-| UCL | Nico González | Manchester City | 250123952 | نعم |
-| UCL | Isaac Babadi | PSV Eindhoven | 250169763 | نعم |
-| UCL | Wisdom Mike | Club Brugge | 250201122 | نعم |
-| UCL | Jack Grealish | Manchester City | 250042329 | نعم |
+| UCL | Talisca | Fenerbahçe | 250075767 | نعم |
 | UCL | Gonzalo | Real Madrid | 250164226 | نعم |
-| UCL | Marc Casadó | Barcelona | 250129965 | نعم |
+| UCL | Félix Correia | Lille | 250106764 | نعم |
+| UCL | Jack Grealish | Manchester City | 250042329 | نعم |
+| UCL | Jerdy Schouten | PSV Eindhoven | 250172787 | نعم |
 | UCL | Hamza Igamane | Lille | 250198257 | نعم |
+| UCL | Matias Fernandez-Pardo | Lille | 250166916 | نعم |
+| UCL | Marc Casadó | Barcelona | 250129965 | نعم |
+| UCL | Nico González | Manchester City | 250123952 | نعم |
+| UCL | Wisdom Mike | Club Brugge | 250201122 | نعم |
+| UCL | Isaac Babadi | PSV Eindhoven | 250169763 | نعم |
 | UCL | Arnau Ortiz | Atlético Madrid | 250197651 | نعم |
-| UCL | Roony Bardghji | Barcelona | 250165617 | نعم |
-| UCL | Thiago Fernández | Villarreal | 250222132 | نعم |
-| UCL | Arman Nahany | Feyenoord | 250218399 | نعم |
-| UCL | Tynan Thompson | Manchester United | 250213748 | نعم |
-| UCL | Franco Mastantuono | Real Madrid | 250210290 | نعم |
-| UCL | José María Giménez | Atlético Madrid | 250063505 | نعم |
-| UCL | Chidozie Obi | Manchester United | 250182702 | نعم |
-| UCL | Arda Tagay | Galatasaray | 250212957 | نعم |
-| UCL | Casper Tengstedt | Feyenoord | 250101874 | نعم |
-| UCL | Nicolas Kühn | Como | 250106148 | نعم |
-| UCL | Evann Guessand | Aston Villa | 250117945 | نعم |
-| UCL | Jeremy Arévalo | VfB Stuttgart | 250218678 | نعم |
-| UCL | Rémy Labeau Lascary | Lens | 250199046 | نعم |
-| UCL | Mohamed Bayo | Lille | 250197958 | نعم |
-| UCL | Veton Berisha | Viking | 250022815 | نعم |
-| UCL | Thiago Almada | Atlético Madrid | 250181747 | نعم |
-| UCL | Arthur Vermeeren | RB Leipzig | 250166930 | نعم |
-| UCL | Matthias Hartl | LASK | 250223432 | نعم |
-| UCL | Giannis Konstantelias | Borussia Dortmund | 250124451 | نعم |
-| UCL | Nick D'Agostino | Viking | 250210009 | نعم |
-| UCL | Ayodele Thomas | RB Leipzig | 250189536 | نعم |
+| UCL | Eguinaldo | Shakhtar Donetsk | 250187759 | نعم |
+| UCL | Johan Bakayoko | RB Leipzig | 250130406 | نعم |
 | UCL | Ilias Akhomach | Villarreal | 250139241 | نعم |
-| UCL | Fábio Vieira | Arsenal | 250113351 | نعم |
+| UCL | Ayodele Thomas | RB Leipzig | 250189536 | نعم |
 | UCL | Amadou Onana | Aston Villa | 250117708 | نعم |
 | UCL | Leon Bailey | Aston Villa | 250099054 | نعم |
 | UCL | Rayan Fofana | Lens | 250189821 | نعم |
+| UCL | Mohamed Bayo | Lille | 250197958 | نعم |
 | UCL | Jivayno Zinhagel | Feyenoord | 250200578 | نعم |
 | UCL | Daniel Yañez | Real Madrid | 250189858 | نعم |
 | UCL | Pablo Garcia | Real Betis | 250191088 | نعم |
 | UCL | Duarte Cunha | FC Porto | 250198318 | نعم |
-| UCL | Robino Vaz | Roma | 250211049 | نعم |
-| UCL | Arijon Ibrahimović | Bayern München | 250139387 | نعم |
+| UCL | Nick D'Agostino | Viking | 250210009 | نعم |
+| UCL | Fábio Vieira | Arsenal | 250113351 | نعم |
 | UCL | Luigi Cherubini | Roma | 250181160 | نعم |
+| UCL | Matthias Hartl | LASK | 250223432 | نعم |
 | UCL | André Miranda | FC Porto | 250193624 | نعم |
-| UCL | Wojciech Szczęsny | Barcelona | 108501 | نعم |
-| UCL | Jordan Bos | Feyenoord | 250192004 | نعم |
+| UCL | Giannis Konstantelias | Borussia Dortmund | 250124451 | نعم |
+| UCL | Arijon Ibrahimović | Bayern München | 250139387 | نعم |
 | UCL | Bastian Assomo | Bayern München | 250224184 | نعم |
+| UCL | Arthur Vermeeren | RB Leipzig | 250166930 | نعم |
 | UCL | Jesse Bisiwu | Barcelona | 250194007 | نعم |
 | UCL | Jens Cajuste | Napoli | 250121175 | نعم |
+| UCL | Jordan Bos | Feyenoord | 250192004 | نعم |
+| UCL | Thiago Fernández | Villarreal | 250222132 | نعم |
 | UCL | Jovan Milošević | VfB Stuttgart | 250167821 | نعم |
+| UCL | Christian Nørgaard | Arsenal | 250022797 | نعم |
 | UCL | Shandre Campbell | Club Brugge | 250200314 | نعم |
 | UCL | Alassane Pléa | PSV Eindhoven | 250026751 | نعم |
+| UCL | Thiago Almada | Atlético Madrid | 250181747 | نعم |
 | UCL | Romano Postema | Viking | 250223247 | نعم |
+| UCL | Franco Mastantuono | Real Madrid | 250210290 | نعم |
 | UCL | Hindrin Chooly | Bodø/Glimt | 250213093 | نعم |
+| UCL | Robino Vaz | Roma | 250211049 | نعم |
 | UCL | Jesper Lindstrøm | Napoli | 250110724 | نعم |
 | UCL | Bryan Zaragoza | Bayern München | 250193528 | نعم |
 | UCL | Gustaf Nilsson | Club Brugge | 250090719 | نعم |
 | UCL | Paul Krapf | LASK | 250217981 | نعم |
 | UCL | Jayden Addai | Como | 250164583 | نعم |
+| UCL | Veton Berisha | Viking | 250022815 | نعم |
+| UCL | Arman Nahany | Feyenoord | 250218399 | نعم |
+| UCL | Rémy Labeau Lascary | Lens | 250199046 | نعم |
+| UCL | Jeremy Arévalo | VfB Stuttgart | 250218678 | نعم |
+| UCL | Wojciech Szczęsny | Barcelona | 108501 | نعم |
 | UCL | Mathis Albert | Borussia Dortmund | 250200705 | نعم |
+| UCL | Evann Guessand | Aston Villa | 250117945 | نعم |
 | UCL | Rafael Nel | Sporting CP | 250177501 | نعم |
 | UCL | Emiliano Martínez | Aston Villa | 250026721 | نعم |
-| UCL | Maycon Cardozo | Bayern München | 250212724 | نعم |
+| UCL | Nicolas Kühn | Como | 250106148 | نعم |
 | UCL | Ada Yüzgeç | Galatasaray | 250207790 | نعم |
 | UCL | Kelvin Neijenhuis | Feyenoord | 250190224 | نعم |
 | UCL | Youssoupha Sanyang | Slavia Prague | 250210228 | نعم |
 | UCL | Erawan Garnier | Lens | 250202843 | نعم |
+| UCL | Casper Tengstedt | Feyenoord | 250101874 | نعم |
 | UCL | Pau Cabanes | Villarreal | 250163574 | نعم |
-| UCL | Cyril Ngonge | Napoli | 250102420 | نعم |
+| UCL | Maycon Cardozo | Bayern München | 250212724 | نعم |
+| UCL | Chidozie Obi | Manchester United | 250182702 | نعم |
+| UCL | Badredine Bouanani | VfB Stuttgart | 250135064 | نعم |
+| UCL | Tynan Thompson | Manchester United | 250213748 | نعم |
 | UCL | Mamadou Sangaré | Lens | 250197453 | نعم |
 | UCL | Justin Diehl | VfB Stuttgart | 250139044 | نعم |
 | UCL | Gabriel Veron | FC Porto | 250174943 | نعم |
 | UCL | Giuseppe Ambrosino | Napoli | 250151632 | نعم |
 | UCL | Izu Onunta | Feyenoord | 250199590 | نعم |
+| UCL | Arda Tagay | Galatasaray | 250212957 | نعم |
+| UCL | Cyril Ngonge | Napoli | 250102420 | نعم |
 | UCL | Anass Salah-Eddine | Roma | 250117587 | نعم |
 | UCL | Sani Suleiman | RB Leipzig | 250200654 | نعم |
 | UCL | Conrad Harder | RB Leipzig | 250187899 | نعم |
 | UCL | Raphael Onyedika | Club Brugge | 250135101 | نعم |
-| UCL | Christian Nørgaard | Arsenal | 250022797 | نعم |
 | UCL | Sam Lammers | PSV Eindhoven | 250088106 | نعم |
 | UCL | Kelvin Frimpong | Viking | 250223245 | نعم |
 | UCL | Jarzinho Malanga | VfB Stuttgart | 250180810 | نعم |
 | UCL | Antonio Arena | Roma | 250206586 | نعم |
-| UCL | Mateus Mide | FC Porto | 250204916 | نعم |
 | UCL | Rodrigo Rodrigues | Sporting CP | 250218236 | نعم |
 | UCL | Noah Edjouma | Lille | 250188518 | نعم |
-| UCL | Badredine Bouanani | VfB Stuttgart | 250135064 | نعم |
+| UCL | José María Giménez | Atlético Madrid | 250063505 | نعم |
+| UCL | Mirza Catovic | VfB Stuttgart | 250201740 | نعم |
 | UCL | Eljif Elmas | RB Leipzig | 250091841 | نعم |
+| UCL | Mateus Mide | FC Porto | 250204916 | نعم |
 | UCL | Manasse Kianga | Slovan Bratislava | 250223008 | نعم |
 | UCL | Gabriel Teixeira | Sporting CP | 250205706 | نعم |
 | UCL | Adonija Ouanda | Slavia Prague | 250223132 | نعم |
-| UCL | Mirza Catovic | VfB Stuttgart | 250201740 | نعم |
 | UCL | Angeliño | Roma | 250064356 | نعم |
 | UCL | Jakub Moder | Feyenoord | 250092129 | نعم |
 | UCL | Iván Jaime | FC Porto | 250102736 | نعم |
@@ -702,37 +702,33 @@
 | UCL | Cheik Thiam | Villarreal | 250229147 | نعم |
 | UCL | Abdoul Koné | RB Leipzig | 250223167 | نعم |
 | UCL | João Teixeira | FC Porto | 250169491 | نعم |
-| UCL | Martim Cunha | FC Porto | 250185409 | نعم |
-| UCL | Stenn De Mol | Feyenoord | 250199586 | نعم |
-| UCL | Juan Musso | Atlético Madrid | 250137521 | نعم |
-| UCL | Dominik Javorček | Slavia Prague | 250124835 | نعم |
-| UCL | Cihan Akgün | Galatasaray | 250212907 | نعم |
-| UCL | Mathieu Gorgelin | Lens | 107754 | نعم |
-| UCL | Hervé Koffi | Lens | 250118383 | نعم |
-| UCL | Jordan Lotomba | Feyenoord | 250200313 | نعم |
-| UCL | Tom Walz | VfB Stuttgart | 250218212 | نعم |
-| UCL | Tarık Çetin | Fenerbahçe | 250067422 | نعم |
-| UCL | Marios Balamotis | AEK Athens | 250210649 | نعم |
-| UCL | Max-Edgar Chabot | Manchester City | 250225269 | نعم |
+| UCL | Adamo Nagalo | PSV Eindhoven | 250187793 | نعم |
+| UCL | Rostyslav Bahlai | Shakhtar Donetsk | 250188875 | نعم |
+| UCL | Matúš Macík | Slovan Bratislava | 250110137 | نعم |
+| UCL | Neil Glossoa | Slavia Prague | 250223594 | نعم |
+| UCL | Willy Kambwala | Como | 250153959 | نعم |
+| UCL | Gijs Smal | Feyenoord | 250174851 | نعم |
 | UCL | Mert Günok | Fenerbahçe | 103243 | نعم |
 | UCL | Fabian Merién | PSV Eindhoven | 250201840 | نعم |
+| UCL | Marios Balamotis | AEK Athens | 250210649 | نعم |
+| UCL | Max-Edgar Chabot | Manchester City | 250225269 | نعم |
 | UCL | Thomas Beelen | Feyenoord | 250187221 | نعم |
 | UCL | Martin Ove Roseth | Viking | 250086599 | نعم |
+| UCL | Altay Bayındır | Manchester United | 250107375 | نعم |
 | UCL | Martin Lund Andersen | Bodø/Glimt | 250212817 | نعم |
 | UCL | Mario Rivas | Real Madrid | 250193666 | نعم |
-| UCL | Altay Bayındır | Manchester United | 250107375 | نعم |
-| UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 | UCL | Isaac Mabaya | Liverpool | 250154425 | نعم |
-| UCL | Matúš Macík | Slovan Bratislava | 250110137 | نعم |
+| UCL | Thato Sibiya | Lille | 250224316 | نعم |
+| UCL | Nick Olij | PSV Eindhoven | 250046909 | نعم |
 | UCL | Rubén Gómez | Villarreal | 250193930 | نعم |
 | UCL | Yakiv Kinareikin | Villarreal | 250175645 | نعم |
 | UCL | Charalampos Lykogiannis | AEK Athens | 250013058 | نعم |
-| UCL | Thato Sibiya | Lille | 250224316 | نعم |
-| UCL | Yiğit Efe Demir | Fenerbahçe | 250174545 | نعم |
 | UCL | Enes Büyük | Galatasaray | 250177185 | نعم |
+| UCL | Yiğit Efe Demir | Fenerbahçe | 250174545 | نعم |
+| UCL | Karl Darlow | Manchester United | 250021790 | نعم |
 | UCL | Christof Katzmayr | LASK | 250206921 | نعم |
-| UCL | João Afonso | FC Porto | 250210106 | نعم |
 | UCL | Alexander Groiß | VfB Stuttgart | 250212172 | نعم |
+| UCL | João Afonso | FC Porto | 250210106 | نعم |
 | UCL | Tim Haksteeg | Feyenoord | 250183766 | نعم |
 | UCL | Dani Slory | Feyenoord | 250200576 | نعم |
 | UCL | Hakeem Agboluaje | Feyenoord | 250190228 | نعم |
@@ -741,42 +737,41 @@
 | UCL | Diego Callai | Sporting CP | 250160990 | نعم |
 | UCL | Martin Georgiev | AEK Athens | 250168437 | نعم |
 | UCL | Dani Martinez | Atlético Madrid | 250176826 | نعم |
-| UCL | Rauf Ayyubov | Sabah FK | 250202766 | نعم |
-| UCL | Karl Darlow | Manchester United | 250021790 | نعم |
-| UCL | Sergio Mestre | Real Madrid | 250154301 | نعم |
 | UCL | Arnau Solà | Atlético Madrid | 250135429 | نعم |
+| UCL | Rauf Ayyubov | Sabah FK | 250202766 | نعم |
+| UCL | Bart Nieuwkoop | Feyenoord | 250056685 | نعم |
+| UCL | Sergio Mestre | Real Madrid | 250154301 | نعم |
 | UCL | Tijn Smolenaars | PSV Eindhoven | 250187771 | نعم |
 | UCL | Amin Ramazanov | Sabah FK | 250138479 | نعم |
-| UCL | Bart Nieuwkoop | Feyenoord | 250056685 | نعم |
 | UCL | Cheikne Kebe | LASK | 250223379 | نعم |
+| UCL | Fabian Schillinger | LASK | 250184503 | نعم |
+| UCL | Diego Conde | Real Betis | 250076131 | نعم |
 | UCL | Nikita Contini | Napoli | 250064393 | نعم |
-| UCL | Ryan Rodriguez German | LASK | 250195616 | نعم |
 | UCL | Amin Ibrahim | LASK | 250223203 | نعم |
-| UCL | Gijs Smal | Feyenoord | 250174851 | نعم |
+| UCL | Jan Ziółkowski | Roma | 250191764 | نعم |
+| UCL | Ryan Rodriguez German | LASK | 250195616 | نعم |
 | UCL | Miguel Gutiérrez | Napoli | 250106969 | نعم |
 | UCL | Mattia Marello | Inter | 250211929 | نعم |
 | UCL | Luca Ortner | LASK | 250223433 | نعم |
 | UCL | Ørjan Nyland | RB Leipzig | 108923 | نعم |
 | UCL | Bjorn Meijer | Club Brugge | 250187320 | نعم |
-| UCL | Fabian Schillinger | LASK | 250184503 | نعم |
 | UCL | Armin Midzic | LASK | 250199268 | نعم |
-| UCL | Diego Conde | Real Betis | 250076131 | نعم |
 | UCL | Sondre Bjørshol | Viking | 250144186 | نعم |
-| UCL | Nick Olij | PSV Eindhoven | 250046909 | نعم |
 | UCL | Giorgi Gocholeishvili | Shakhtar Donetsk | 250114145 | نعم |
-| UCL | Jan Ziółkowski | Roma | 250191764 | نعم |
 | UCL | Ousmane Toure | Lille | 250165236 | نعم |
 | UCL | Mauro Vigorito | Como | 250016024 | نعم |
 | UCL | Youssoupha Mbodji | Slavia Prague | 250212115 | نعم |
+| UCL | Radoslaw Zelezny | Roma | 250179333 | نعم |
 | UCL | Marco Bizot | Aston Villa | 250006714 | نعم |
 | UCL | Dermot Mee | Manchester United | 250128702 | نعم |
 | UCL | Marleyson Cruz | Feyenoord | 250189848 | نعم |
 | UCL | Javi Navarro | Real Madrid | 250201421 | نعم |
 | UCL | Orlando Gill | Lille | 250218467 | نعم |
+| UCL | Nidal Čelik | Lens | 250171976 | نعم |
 | UCL | Andre Garcia | Club Brugge | 250216973 | نعم |
 | UCL | Moncef Zekri | Sporting CP | 250224838 | نعم |
 | UCL | João Costa | FC Porto | 250040614 | نعم |
-| UCL | Radoslaw Zelezny | Roma | 250179333 | نعم |
+| UCL | Matthew Mparaganda | Feyenoord | 250199589 | نعم |
 | UCL | Manoël Verhaeghe | LASK | 250217987 | نعم |
 | UCL | Marlon Santos | Shakhtar Donetsk | 250101096 | نعم |
 | UCL | Maik Nawrocki | Lens | 250109381 | نعم |
@@ -787,9 +782,9 @@
 | UCL | Liam Bossin | Feyenoord | 250065934 | نعم |
 | UCL | Erlend Jacobsen | Viking | 250223246 | نعم |
 | UCL | Ondřej Kolář | Slavia Prague | 250052788 | نعم |
+| UCL | Joe Gauci | Aston Villa | 250193525 | نعم |
 | UCL | Regis Gurtner | Lens | 101529 | نعم |
 | UCL | Almugera Kabar | Borussia Dortmund | 250170133 | نعم |
-| UCL | Joe Gauci | Aston Villa | 250193525 | نعم |
 | UCL | Illan Meslier | Arsenal | 250127437 | نعم |
 | UCL | Luca Reggiani | Borussia Dortmund | 250193505 | نعم |
 | UCL | Kiril Fesiun | Shakhtar Donetsk | 250160835 | نعم |
@@ -804,27 +799,38 @@
 | UCL | Joel van den Berg | PSV Eindhoven | 250182489 | نعم |
 | UCL | Dan-Axel Zagadou | VfB Stuttgart | 250087431 | نعم |
 | UCL | Vitězslav Jaroš | Liverpool | 250113263 | نعم |
-| UCL | Nidal Čelik | Lens | 250171976 | نعم |
-| UCL | Matthew Mparaganda | Feyenoord | 250199589 | نعم |
-| UCL | Arthur Vignaud | Paris Saint-Germain | 250192231 | نعم |
-| UCL | Arnau Tenas | Villarreal | 250106979 | نعم |
 | UCL | Andres Cuenca | Como | 250190378 | نعم |
+| UCL | Dominik Livaković | Barcelona | 250042625 | نعم |
+| UCL | Martim Cunha | FC Porto | 250185409 | نعم |
+| UCL | Stenn De Mol | Feyenoord | 250199586 | نعم |
+| UCL | Juan Musso | Atlético Madrid | 250137521 | نعم |
+| UCL | Dominik Javorček | Slavia Prague | 250124835 | نعم |
+| UCL | Cihan Akgün | Galatasaray | 250212907 | نعم |
+| UCL | Oleksandr Karavaiev | Shakhtar Donetsk | 250004740 | نعم |
+| UCL | Mathieu Gorgelin | Lens | 107754 | نعم |
+| UCL | Hervé Koffi | Lens | 250118383 | نعم |
+| UCL | Jordan Lotomba | Feyenoord | 250200313 | نعم |
+| UCL | Tom Walz | VfB Stuttgart | 250218212 | نعم |
+| UCL | Arthur Vignaud | Paris Saint-Germain | 250192231 | نعم |
+| UCL | Vince Osuji | Club Brugge | 250205712 | نعم |
+| UCL | Arnau Tenas | Villarreal | 250106979 | نعم |
 | UCL | Mannou Berger | Feyenoord | 250178085 | نعم |
 | UCL | Jan Luca Riedl | Borussia Dortmund | 250200719 | نعم |
 | UCL | Marcus Bettinelli | Manchester City | 250011491 | نعم |
-| UCL | Dominik Livaković | Barcelona | 250042625 | نعم |
 | UCL | Maximilian Herwerth | VfB Stuttgart | 250199540 | نعم |
-| UCL | Oleksandr Karavaiev | Shakhtar Donetsk | 250004740 | نعم |
-| UCL | Vince Osuji | Club Brugge | 250205712 | نعم |
-| UCL | Adamo Nagalo | PSV Eindhoven | 250187793 | نعم |
+| UCL | Tarık Çetin | Fenerbahçe | 250067422 | نعم |
+| UCL | Alex Quevedo | Villarreal | 250229131 | نعم |
+| UCL | Diant Ramaj | Borussia Dortmund | 250137491 | نعم |
 | UCL | Anders Bærtelsen | Viking | 250103898 | نعم |
 | UCL | Yusuf Kahraman | Galatasaray | 250206683 | نعم |
-| UCL | Alex Quevedo | Villarreal | 250229131 | نعم |
+| UCL | Alessandro Longoni | Paris Saint-Germain | 250193777 | نعم |
 | UCL | Tijme Wessels | Feyenoord | 250199597 | نعم |
 | UCL | Tom Heaton | Manchester United | 69582 | نعم |
-| UCL | Tommy Setford | Arsenal | 250164740 | نعم |
-| UCL | Alessandro Longoni | Paris Saint-Germain | 250193777 | نعم |
+| UCL | Silas Ostrzinski | Borussia Dortmund | 250153408 | نعم |
 | UCL | Marli Salmon | Arsenal | 250199801 | نعم |
+| UCL | Tommy Setford | Arsenal | 250164740 | نعم |
+| UCL | Alaa Ghram | Shakhtar Donetsk | 250194557 | نعم |
+| UCL | Ignace Van Der Brempt | Como | 250108593 | نعم |
 | UCL | Matias Jaiteh | Bodø/Glimt | 250213119 | نعم |
 | UCL | Patrick Drewes | Borussia Dortmund | 250077579 | نعم |
 | UCL | Sven Ulreich | Bayern München | 1902445 | نعم |
@@ -833,30 +839,24 @@
 | UCL | Jayden Oosterwolde | Fenerbahçe | 250182326 | نعم |
 | UCL | Miguel Adje | Borussia Dortmund | 250211913 | نعم |
 | UCL | Stefan Drljača | VfB Stuttgart | 250125340 | نعم |
-| UCL | Alaa Ghram | Shakhtar Donetsk | 250194557 | نعم |
 | UCL | Leopold Zingerle | RB Leipzig | 250054306 | نعم |
 | UCL | Héctor Fort | Barcelona | 250171667 | نعم |
 | UCL | Metehan Baltacı | Galatasaray | 250123894 | نعم |
-| UCL | Daiki Hashioka | Slavia Prague | 250189793 | نعم |
 | UCL | Jankat Yilmaz | Galatasaray | 250139356 | نعم |
+| UCL | Daiki Hashioka | Slavia Prague | 250189793 | نعم |
 | UCL | Ognjen Mimovic | Fenerbahçe | 250164004 | نعم |
-| UCL | Ignace Van Der Brempt | Como | 250108593 | نعم |
 | UCL | Diego Arroyo | Shakhtar Donetsk | 250209226 | نعم |
 | UCL | Alessandro Buongiorno | Napoli | 250088491 | نعم |
-| UCL | Nordin Jackers | Club Brugge | 250066521 | نعم |
 | UCL | Twan Schens | Feyenoord | 250199595 | نعم |
+| UCL | Nordin Jackers | Club Brugge | 250066521 | نعم |
 | UCL | Edoardo Goldaniga | Como | 250078776 | نعم |
 | UCL | Lucas Nagel | VfB Stuttgart | 250224503 | نعم |
 | UCL | James Wright | Aston Villa | 250188465 | نعم |
 | UCL | Giorgio De Marzi | Roma | 250205559 | نعم |
 | UCL | João Virginia | Sporting CP | 250089238 | نعم |
+| UCL | Dominik Nothnagel | VfB Stuttgart | 250212173 | نعم |
 | UCL | Jesus Fortea | Real Madrid | 250179703 | نعم |
 | UCL | Joan Martínez | Real Madrid | 250191276 | نعم |
-| UCL | Dominik Nothnagel | VfB Stuttgart | 250212173 | نعم |
 | UCL | Arnaud Bodart | Lille | 250103245 | نعم |
-| UCL | Silas Ostrzinski | Borussia Dortmund | 250153408 | نعم |
 | UCL | Kosta Nedeljković | Aston Villa | 250164008 | نعم |
-| UCL | Diant Ramaj | Borussia Dortmund | 250137491 | نعم |
-| UCL | Rostyslav Bahlai | Shakhtar Donetsk | 250188875 | نعم |
-| UCL | Neil Glossoa | Slavia Prague | 250223594 | نعم |
-| UCL | Willy Kambwala | Como | 250153959 | نعم |
+| UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
