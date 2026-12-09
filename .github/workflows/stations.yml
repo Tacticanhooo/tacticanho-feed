@@ -1,0 +1,95 @@
+name: Stations
+
+# Counts the rank stations and saves them next to the feed.
+# The counter script is downloaded from the app, so nothing is pasted here.
+# Wakes every 10 minutes but only counts after the round's own deadline: the
+# script reads deadline_time from the game and stops in seconds before it, and
+# stops in seconds too when the round is already counted.
+
+on:
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      league:
+        description: "EPL or ROSHN"
+        required: true
+        default: "EPL"
+      only:
+        description: "Station size to count (e.g. 100000)"
+        required: true
+        default: "100000"
+      sample:
+        description: "Read every Nth squad"
+        required: true
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stations
+  cancel-in-progress: false
+
+jobs:
+  stations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Download the counter script
+        run: |
+          set -euo pipefail
+          mkdir -p stations
+          curl -fsSL "https://tacticanho.vercel.app/stations/crawl-stations.mjs" -o stations/crawl-stations.mjs
+          if ! head -n 1 stations/crawl-stations.mjs | grep -q '^#!/usr/bin/env node'; then
+            echo "the URL did not return the script:"
+            head -c 300 stations/crawl-stations.mjs
+            exit 1
+          fi
+          node --check stations/crawl-stations.mjs
+          echo "script downloaded and parsed"
+
+      - name: EPL up to 10k (every squad)
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: node stations/crawl-stations.mjs --league EPL --max 10000 --sample 1 --out stations/EPL.json
+
+      - name: EPL 100k (every 20th squad)
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: node stations/crawl-stations.mjs --league EPL --only 100000 --max 100000 --sample 20 --out stations/EPL.json
+
+      - name: EPL 500k (every 25th squad)
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: node stations/crawl-stations.mjs --league EPL --only 500000 --max 500000 --sample 25 --out stations/EPL.json
+
+      - name: ROSHN up to 20k (every squad)
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: node stations/crawl-stations.mjs --league ROSHN --max 20000 --sample 1 --out stations/ROSHN.json
+
+      - name: Count one station on demand
+        if: github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: node stations/crawl-stations.mjs --league "${{ inputs.league }}" --only "${{ inputs.only }}" --max "${{ inputs.only }}" --sample "${{ inputs.sample }}" --force
+
+      - name: Save the numbers
+        run: |
+          git config user.name "stations-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add stations
+          if git diff --staged --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "stations: round update"
+            git push
+          fi
