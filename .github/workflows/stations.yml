@@ -1,7 +1,13 @@
 name: Stations
 on:
   schedule:
-    - cron: "17 * * * *"
+    # Four entries instead of one: the gate exits in seconds when there is
+    # nothing to count, so the extra fires cost almost nothing, and if one is
+    # dropped the next one picks it up.
+    - cron: "7 * * * *"
+    - cron: "22 * * * *"
+    - cron: "37 * * * *"
+    - cron: "52 * * * *"
   workflow_dispatch:
     inputs:
       league: {description: "EPL or ROSHN", default: "EPL"}
