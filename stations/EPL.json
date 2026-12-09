@@ -1,7 +1,8 @@
 {
   "league": "EPL",
   "gw": 14,
-  "generatedAt": "2026-12-09T15:08:55.701Z",
+  "phase": "final",
+  "generatedAt": "2026-12-09T15:28:13.694Z",
   "entry": 51729,
   "fieldSize": 11324510,
   "squad": [
@@ -24,19 +25,30 @@
   "captain": 166,
   "stations": [
     {
-      "size": 100000,
-      "covered": 100000,
+      "size": 1000,
+      "covered": 1000,
       "sampled": false,
       "pending": false,
+      "phase": "final",
       "captains": [
         {
           "element": 346,
           "name": "Calvert-Lewin",
           "club": "LEE",
           "position": "FWD",
-          "count": 33952,
-          "pct": 34,
+          "count": 400,
+          "pct": 40,
           "points": 13,
+          "bonus": 3
+        },
+        {
+          "element": 426,
+          "name": "B.Fernandes",
+          "club": "MUN",
+          "position": "MID",
+          "count": 351,
+          "pct": 35.1,
+          "points": 16,
           "bonus": 3
         },
         {
@@ -44,29 +56,9 @@
           "name": "Haaland",
           "club": "MCI",
           "position": "FWD",
-          "count": 31040,
-          "pct": 31,
+          "count": 175,
+          "pct": 17.5,
           "points": 6,
-          "bonus": 0
-        },
-        {
-          "element": 426,
-          "name": "B.Fernandes",
-          "club": "MUN",
-          "position": "MID",
-          "count": 20736,
-          "pct": 20.7,
-          "points": 16,
-          "bonus": 3
-        },
-        {
-          "element": 453,
-          "name": "Barnes",
-          "club": "NEW",
-          "position": "MID",
-          "count": 2879,
-          "pct": 2.9,
-          "points": 2,
           "bonus": 0
         },
         {
@@ -74,8 +66,18 @@
           "name": "Tavernier",
           "club": "BOU",
           "position": "MID",
-          "count": 2877,
-          "pct": 2.9,
+          "count": 22,
+          "pct": 2.2,
+          "points": 2,
+          "bonus": 0
+        },
+        {
+          "element": 453,
+          "name": "Barnes",
+          "club": "NEW",
+          "position": "MID",
+          "count": 14,
+          "pct": 1.4,
           "points": 2,
           "bonus": 0
         },
@@ -84,8 +86,8 @@
           "name": "Evanilson",
           "club": "BOU",
           "position": "FWD",
-          "count": 2540,
-          "pct": 2.5,
+          "count": 10,
+          "pct": 1,
           "points": 2,
           "bonus": 0
         }
@@ -96,8 +98,8 @@
           "name": "Verbruggen",
           "club": "BHA",
           "position": "GK",
-          "count": 43309,
-          "pct": 43.3,
+          "count": 400,
+          "pct": 40,
           "points": 9,
           "bonus": 3
         },
@@ -106,8 +108,8 @@
           "name": "Ajayi",
           "club": "HUL",
           "position": "DEF",
-          "count": 2149,
-          "pct": 2.1,
+          "count": 9,
+          "pct": 0.9,
           "points": 8,
           "bonus": 0
         },
@@ -116,8 +118,8 @@
           "name": "Haaland",
           "club": "MCI",
           "position": "FWD",
-          "count": 95351,
-          "pct": 95.4,
+          "count": 960,
+          "pct": 96,
           "points": 6,
           "bonus": 0
         },
@@ -126,8 +128,8 @@
           "name": "De Cuyper",
           "club": "BHA",
           "position": "DEF",
-          "count": 65045,
-          "pct": 65,
+          "count": 592,
+          "pct": 59.2,
           "points": 6,
           "bonus": 0
         },
@@ -136,8 +138,8 @@
           "name": "Gibbs-White",
           "club": "NFO",
           "position": "MID",
-          "count": 30366,
-          "pct": 30.4,
+          "count": 388,
+          "pct": 38.8,
           "points": 3,
           "bonus": 0
         }
@@ -148,8 +150,8 @@
           "name": "Calvert-Lewin",
           "club": "LEE",
           "position": "FWD",
-          "count": 69644,
-          "pct": 69.6,
+          "count": 828,
+          "pct": 82.8,
           "points": 13,
           "bonus": 3
         },
@@ -158,40 +160,40 @@
           "name": "B.Fernandes",
           "club": "MUN",
           "position": "MID",
-          "count": 32698,
-          "pct": 32.7,
+          "count": 473,
+          "pct": 47.3,
           "points": 16,
           "bonus": 3
-        },
-        {
-          "element": 334,
-          "name": "Muharemović",
-          "club": "LEE",
-          "position": "DEF",
-          "count": 69583,
-          "pct": 69.6,
-          "points": 4,
-          "bonus": 0
         },
         {
           "element": 4,
           "name": "Gabriel",
           "club": "ARS",
           "position": "DEF",
-          "count": 25623,
-          "pct": 25.6,
+          "count": 368,
+          "pct": 36.8,
           "points": 10,
           "bonus": 2
         },
         {
-          "element": 124,
-          "name": "Groß",
-          "club": "BHA",
-          "position": "MID",
-          "count": 67220,
-          "pct": 67.2,
-          "points": 3,
+          "element": 334,
+          "name": "Muharemović",
+          "club": "LEE",
+          "position": "DEF",
+          "count": 802,
+          "pct": 80.2,
+          "points": 4,
           "bonus": 0
+        },
+        {
+          "element": 504,
+          "name": "Vuskovic",
+          "club": "BHA",
+          "position": "DEF",
+          "count": 265,
+          "pct": 26.5,
+          "points": 9,
+          "bonus": 3
         }
       ]
     }
