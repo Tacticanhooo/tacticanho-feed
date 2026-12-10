@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-10 00:31 بتوقيت القاهرة (استغرق 60 ثانية)
+- **آخر تشغيل:** 2026-12-10 04:30 بتوقيت القاهرة (استغرق 160 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 140 | 140 | 0 | 679 | تم بنجاح |
 | ROSHN | 124 | 124 | 0 | 719 | تم بنجاح |
-| UCL | 101 | 101 | 0 | 1177 | تم بنجاح |
+| UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 849
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -484,7 +484,6 @@
 | UCL | Hamza Abdelkarim | Barcelona | 250221011 | نعم |
 | UCL | Tijjani Reijnders | Manchester City | 250121294 | نعم |
 | UCL | Roony Bardghji | Barcelona | 250165617 | نعم |
-| UCL | William Saliba | Arsenal | 250127439 | نعم |
 | UCL | Gabriel Carvalho | Shakhtar Donetsk | 250224147 | نعم |
 | UCL | Talisca | Fenerbahçe | 250075767 | نعم |
 | UCL | Gonzalo | Real Madrid | 250164226 | نعم |
@@ -497,7 +496,6 @@
 | UCL | Nico González | Manchester City | 250123952 | نعم |
 | UCL | Wisdom Mike | Club Brugge | 250201122 | نعم |
 | UCL | Isaac Babadi | PSV Eindhoven | 250169763 | نعم |
-| UCL | Arnau Ortiz | Atlético Madrid | 250197651 | نعم |
 | UCL | Eguinaldo | Shakhtar Donetsk | 250187759 | نعم |
 | UCL | Johan Bakayoko | RB Leipzig | 250130406 | نعم |
 | UCL | Ilias Akhomach | Villarreal | 250139241 | نعم |
@@ -568,7 +566,6 @@
 | UCL | Sani Suleiman | RB Leipzig | 250200654 | نعم |
 | UCL | Conrad Harder | RB Leipzig | 250187899 | نعم |
 | UCL | Raphael Onyedika | Club Brugge | 250135101 | نعم |
-| UCL | Sam Lammers | PSV Eindhoven | 250088106 | نعم |
 | UCL | Kelvin Frimpong | Viking | 250223245 | نعم |
 | UCL | Jarzinho Malanga | VfB Stuttgart | 250180810 | نعم |
 | UCL | Antonio Arena | Roma | 250206586 | نعم |
@@ -647,7 +644,6 @@
 | UCL | Christopher Olivier | VfB Stuttgart | 250199543 | نعم |
 | UCL | Ricardo Mangas | Sporting CP | 250077643 | نعم |
 | UCL | Luca Dahl Tomasson | Feyenoord | 250218024 | نعم |
-| UCL | Jonathan Gradit | Lens | 250007575 | نعم |
 | UCL | Alejandro Granados | Club Brugge | 250185093 | نعم |
 | UCL | Emre Can | Borussia Dortmund | 250017824 | نعم |
 | UCL | Gerónimo Rulli | Manchester City | 250073918 | نعم |
@@ -815,7 +811,6 @@
 | UCL | Vince Osuji | Club Brugge | 250205712 | نعم |
 | UCL | Arnau Tenas | Villarreal | 250106979 | نعم |
 | UCL | Mannou Berger | Feyenoord | 250178085 | نعم |
-| UCL | Jan Luca Riedl | Borussia Dortmund | 250200719 | نعم |
 | UCL | Marcus Bettinelli | Manchester City | 250011491 | نعم |
 | UCL | Maximilian Herwerth | VfB Stuttgart | 250199540 | نعم |
 | UCL | Tarık Çetin | Fenerbahçe | 250067422 | نعم |
@@ -829,11 +824,9 @@
 | UCL | Silas Ostrzinski | Borussia Dortmund | 250153408 | نعم |
 | UCL | Marli Salmon | Arsenal | 250199801 | نعم |
 | UCL | Tommy Setford | Arsenal | 250164740 | نعم |
-| UCL | Alaa Ghram | Shakhtar Donetsk | 250194557 | نعم |
 | UCL | Ignace Van Der Brempt | Como | 250108593 | نعم |
 | UCL | Matias Jaiteh | Bodø/Glimt | 250213119 | نعم |
 | UCL | Patrick Drewes | Borussia Dortmund | 250077579 | نعم |
-| UCL | Sven Ulreich | Bayern München | 1902445 | نعم |
 | UCL | Leonidas Stergiou | VfB Stuttgart | 250119144 | نعم |
 | UCL | Isak Sjong | Bodø/Glimt | 250182524 | نعم |
 | UCL | Jayden Oosterwolde | Fenerbahçe | 250182326 | نعم |
