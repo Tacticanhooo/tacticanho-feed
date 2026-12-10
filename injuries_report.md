@@ -128,6 +128,7 @@
 - **Leeds United | Mateo Joseph** (مصاب/موقوف, احتمال=0%) — Knee injury - Unknown return date (2026-12-10)
 - **Liverpool | Pecsi** (مصاب/موقوف, احتمال=0%) — Has joined TSV Hartberg on loan for the rest of the season (2026-12-10)
 - **Liverpool | Jaros** (مصاب/موقوف, احتمال=0%) — Knee injury - Unknown return date (2026-12-10)
+- **Liverpool | Virgil** (مشكوك, احتمال=75%) — Knee injury - 75% chance of playing (2026-12-10)
 - **Liverpool | Bradley** (مصاب/موقوف, احتمال=0%) — Knee injury - Expected back 12 Dec (2026-12-10)
 - **Liverpool | Leoni** (مصاب/موقوف, احتمال=0%) — Knee injury - Expected back 12 Dec (2026-12-10)
 - **Liverpool | Ramsay** (مصاب/موقوف, احتمال=0%) — Has joined St Mirren on loan for the rest of the season (2026-12-10)
