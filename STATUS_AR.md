@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-11 18:25 بتوقيت القاهرة (استغرق 79 ثانية)
+- **آخر تشغيل:** 2026-12-11 21:51 بتوقيت القاهرة (استغرق 81 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 140 | 140 | 0 | 679 | تم بنجاح |
-| ROSHN | 128 | 128 | 0 | 719 | تم بنجاح |
+| ROSHN | 130 | 130 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 841
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -290,7 +290,6 @@
 | ROSHN | Abdullah Mansour Al Rashidi | Al Ittihad | 255 | نعم |
 | ROSHN | Yaseen bin Khalid Al Jaber | Al Ittihad | 256 | نعم |
 | ROSHN | Abdulrahman bin Mohamme Hazazi | Al Ittihad | 257 | نعم |
-| ROSHN | Ahmed Sharahili | Al Ittihad | 260 | نعم |
 | ROSHN | Hamed Al Ghamdi | Al Ittihad | 262 | نعم |
 | ROSHN | Adnan Al Bishri | Al Ittihad | 268 | نعم |
 | ROSHN | Nawaf Al Jadaani | Al Ittihad | 270 | نعم |
@@ -853,3 +852,8 @@
 | UCL | Arnaud Bodart | Lille | 250103245 | نعم |
 | UCL | Kosta Nedeljković | Aston Villa | 250164008 | نعم |
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
+
+## تغييرات القائمة الرسمية (`official_players`)
+- **EPL**: 679 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).
