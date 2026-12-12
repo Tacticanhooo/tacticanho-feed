@@ -1,5 +1,5 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-11 22:41 بتوقيت القاهرة (استغرق 79 ثانية)
+- **آخر تشغيل:** 2026-12-12 02:12 بتوقيت القاهرة (استغرق 89 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
@@ -422,7 +422,7 @@
 | ROSHN | Qasem Begheel | Al Hazem | 567 | نعم |
 | ROSHN | Bruno Miguel Semedo Varela | Al Hazem | 568 | نعم |
 | ROSHN | Nawaf Al Bishri | Al Hazem | 569 | نعم |
-| ROSHN | Ahmed Asiri | Al Hazem | 570 | نعم |
+| ROSHN | Ahmed Asiri (Al Hazem) | Al Hazem | 570 | نعم |
 | ROSHN | Rayan Al Sharekh | Al Hazem | 575 | نعم |
 | ROSHN | Faiz Hausawi | Al Hazem | 576 | نعم |
 | ROSHN | Abdulrazzaq Sawlan Awaji | Al Hazem | 578 | نعم |
@@ -680,7 +680,7 @@
 | UCL | Nick De Koning | Feyenoord | 250200556 | نعم |
 | UCL | Kiliann Sildillia | PSV Eindhoven | 250177927 | نعم |
 | UCL | Assan Sanyang | Bodø/Glimt | 250225019 | نعم |
-| UCL | Aaron Wan-Bissaka | Aston Villa | 250220317 | نعم |
+| UCL | Aaron Wan-Bissaka (Aston Villa) | Aston Villa | 250220317 | نعم |
 | UCL | Jesper Rabben Nygård | Bodø/Glimt | 250213129 | نعم |
 | UCL | Kasper Solhaug | Bodø/Glimt | 250213132 | نعم |
 | UCL | Jorge Cestero | Real Madrid | 250189623 | نعم |
