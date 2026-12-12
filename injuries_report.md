@@ -207,6 +207,7 @@
 
 ## ROSHN
 - **Al Ahli | Ibañez** (مشكوك, احتمال=50%) — Doubtful - مشكوك في مشاركته (2026-12-12)
+- **Al Ahli | Al Johani** (مصاب/موقوف, احتمال=0%) — Suspended for Round 16 - موقوف عن الجولة الـ16 (2026-12-12)
 - **Al Ahli | Bello** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-12)
 - **Al Ahli | Dams** (مصاب/موقوف, احتمال=0%) — Move to Club Brugge - إنتقال إلى كلوب بروج (2026-12-12)
 - **Al Ahli | Al Salami** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-12)
