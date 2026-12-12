@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-12 17:37 بتوقيت القاهرة (استغرق 75 ثانية)
+- **آخر تشغيل:** 2026-12-13 01:11 بتوقيت القاهرة (استغرق 128 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 140 | 140 | 0 | 679 | تم بنجاح |
-| ROSHN | 131 | 131 | 0 | 719 | تم بنجاح |
+| EPL | 144 | 144 | 0 | 682 | تم بنجاح |
+| ROSHN | 133 | 133 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 841
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -98,8 +98,8 @@
 | EPL | Harrison Reed | Fulham | 270 | نعم |
 | EPL | Jonah Kusi-Asare | Fulham | 272 | نعم |
 | EPL | Luc De Fougerolles | Fulham | 610 | نعم |
-| EPL | Macaulay Zepa | Fulham | 626 | نعم |
 | EPL | Dino Kaiser | Fulham | 674 | نعم |
+| EPL | Dan Casey | Fulham | 680 | نعم |
 | EPL | Dillon Phillips | Hull City | 273 | نعم |
 | EPL | Jack Butland | Hull City | 274 | نعم |
 | EPL | Harvey Cartwright | Hull City | 275 | نعم |
@@ -154,6 +154,7 @@
 | EPL | Jayden Danns | Liverpool | 382 | نعم |
 | EPL | Harvey Elliott | Liverpool | 383 | نعم |
 | EPL | Luke Chambers | Liverpool | 678 | نعم |
+| EPL | Talla Ndiaye | Liverpool | 682 | نعم |
 | EPL | Marcus Bettinelli | Manchester City | 386 | نعم |
 | EPL | Rayan Aït-Nouri | Manchester City | 392 | نعم |
 | EPL | Max Alleyne | Manchester City | 394 | نعم |
@@ -187,6 +188,7 @@
 | EPL | Vakhtang Salia | Newcastle United | 664 | نعم |
 | EPL | Michael Mills | Newcastle United | 665 | نعم |
 | EPL | Kyran Thompson | Newcastle United | 666 | نعم |
+| EPL | Afner Bernardinho Cá | Newcastle United | 681 | نعم |
 | EPL | John Victor Maciel Furtado | Nottingham Forest | 468 | نعم |
 | EPL | Felipe Rodrigues da Silva | Nottingham Forest | 470 | نعم |
 | EPL | Nicolò Savona | Nottingham Forest | 475 | نعم |
@@ -282,7 +284,6 @@
 | ROSHN | Nawaf Hazazi | Al-Ettifaq | 243 | نعم |
 | ROSHN | Redha Adnan Al Abdullah | Al-Ettifaq | 246 | نعم |
 | ROSHN | Talal Haji | Al-Ettifaq | 263 | نعم |
-| ROSHN | Riyadh Sharahili | Al-Ettifaq | 619 | نعم |
 | ROSHN | Ali Mohsen Abdullah Al Essa | Al-Ettifaq | 640 | نعم |
 | ROSHN | Wafi Sheikh Sharif Mohamed | Al-Ettifaq | 718 | نعم |
 | ROSHN | Mohammed Yahya Hazazi | Al Ittihad | 252 | نعم |
@@ -854,6 +855,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 679 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 679 → 682 (+3 / -0) — أُضيف: Casey (Fulham) [id:680], Bernardinho Cá (Newcastle) [id:681], Ndiaye (Liverpool) [id:682]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).
