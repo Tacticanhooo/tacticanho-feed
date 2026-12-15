@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-15 16:44 بتوقيت القاهرة (استغرق 85 ثانية)
+- **آخر تشغيل:** 2026-12-15 22:21 بتوقيت القاهرة (استغرق 100 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 150 | 150 | 0 | 683 | تم بنجاح |
-| ROSHN | 133 | 133 | 0 | 719 | تم بنجاح |
+| ROSHN | 135 | 135 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 843
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -286,7 +286,6 @@
 | ROSHN | Redha Adnan Al Abdullah | Al-Ettifaq | 246 | نعم |
 | ROSHN | Talal Haji | Al-Ettifaq | 263 | نعم |
 | ROSHN | Ali Mohsen Abdullah Al Essa | Al-Ettifaq | 640 | نعم |
-| ROSHN | Wafi Sheikh Sharif Mohamed | Al-Ettifaq | 718 | نعم |
 | ROSHN | Mohammed Yahya Hazazi | Al Ittihad | 252 | نعم |
 | ROSHN | Osama Al Mermesh | Al Ittihad | 253 | نعم |
 | ROSHN | Abdullah Mansour Al Rashidi | Al Ittihad | 255 | نعم |
