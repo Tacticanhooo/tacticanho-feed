@@ -216,6 +216,7 @@
 - **Al Fateh FC | Al Hudaybi** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-16)
 - **Al Fateh FC | Al Hamad** (مصاب/موقوف, احتمال=0%) — Loan to Al Jeel - إعارة الى الجيل (2026-12-16)
 - **Al Fateh FC | Al Dabbas** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-16)
+- **Al Fateh FC | Al Abdulwahed** (مصاب/موقوف, احتمال=0%) — Suspended for Round 17 - موقوف عن الجولة الـ17 (2026-12-16)
 - **Al Fateh FC | Saadane** (مشكوك, احتمال=50%) — Doubtful - مشكوك في مشاركته (2026-12-16)
 - **Al Fateh FC | Machado** (مصاب/موقوف, احتمال=0%) — Free Agent - لاعب حرّ (2026-12-16)
 - **Al Fateh FC | Vargas** (مصاب/موقوف, احتمال=0%) — Move to Gimnasia - انتقال الى جيمنازيا (2026-12-16)
