@@ -354,7 +354,6 @@
 - **Al Qadsiah | M. Carvalho** (مصاب/موقوف, احتمال=0%) — Loan to Chapecoense - إعارة الى شابيكوينسي (2026-12-16)
 - **Al Qadsiah | I. Almena** (مصاب/موقوف, احتمال=0%) — Loan to Dinamo Zagreb - إعارة الى دينامو زغرب (2026-12-16)
 - **Al Qadsiah | Jimenez** (مصاب/موقوف, احتمال=0%) — Loan to Jeddah - إعارة الى جدة (2026-12-16)
-- **Al Qadsiah | Reijnders** (مشكوك, احتمال=50%) — Doubtful - مشكوك في مشاركته (2026-12-16)
 - **Al Qadsiah | Diabate** (مشكوك, احتمال=50%) — Doubtful - مشكوك في مشاركته (2026-12-16)
 - **Al Kholood | R. Al Mutairi** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-16)
 - **Al Kholood | A. Al Harbi** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-16)
