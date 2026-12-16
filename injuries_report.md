@@ -71,7 +71,6 @@
 - **Crystal Palace | Mitchell** (مشكوك, احتمال=75%) — Knee injury - 75% chance of playing (2026-12-16)
 - **Crystal Palace | Sosa** (مصاب/موقوف, احتمال=0%) — Has joined FC Cologne on loan for the rest of the season (2026-12-16)
 - **Crystal Palace | Chadi Riad** (مصاب/موقوف, احتمال=0%) — Knee injury - Unknown return date (2026-12-16)
-- **Crystal Palace | Mingueza** (مشكوك, احتمال=75%) — Unspecified injury - 75% chance of playing (2026-12-16)
 - **Crystal Palace | Sarr** (مصاب/موقوف, احتمال=0%) — Groin injury - Expected back 13 Dec (2026-12-16)
 - **Crystal Palace | Devenny** (مصاب/موقوف, احتمال=0%) — Has joined Stoke City permanently (2026-12-16)
 - **Crystal Palace | Esse** (مصاب/موقوف, احتمال=0%) — Has joined Millwall on loan for the rest of the season (2026-12-16)
