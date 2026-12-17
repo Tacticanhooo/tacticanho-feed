@@ -314,7 +314,6 @@
 - **Al Riyadh | Sackey** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-17)
 - **Al Riyadh | Al Bloushi** (مصاب/موقوف, احتمال=0%) — Move to Hajer - إنتقال الى هاجر (2026-12-17)
 - **Al Riyadh | Sylla** (مصاب/موقوف, احتمال=0%) — Move to Ittihad Libya - إنتقال الى اتحاد ليبيا (2026-12-17)
-- **Al Riyadh | Lekhal** (مصاب/موقوف, احتمال=0%) — Suspended for Round 16 - موقوف عن الجولة الـ16 (2026-12-17)
 - **Al Riyadh | Tozé** (مصاب/موقوف, احتمال=0%) — Free Agent - لاعب حرّ (2026-12-17)
 - **Al Riyadh | N. Hawsawi** (مصاب/موقوف, احتمال=0%) — Unregistered - غير مقيّد (2026-12-17)
 - **Al Shabab | Al Obud** (مشكوك, احتمال=50%) — Doubtful - مشكوك في مشاركته (2026-12-17)

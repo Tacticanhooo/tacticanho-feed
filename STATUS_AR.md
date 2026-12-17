@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-17 18:22 بتوقيت القاهرة (استغرق 113 ثانية)
+- **آخر تشغيل:** 2026-12-17 20:26 بتوقيت القاهرة (استغرق 94 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 150 | 150 | 0 | 683 | تم بنجاح |
-| ROSHN | 138 | 138 | 0 | 719 | تم بنجاح |
+| ROSHN | 140 | 140 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 841
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -300,7 +300,6 @@
 | ROSHN | Unai Hernandez | Al Ittihad | 285 | نعم |
 | ROSHN | Mahamadou Doumbia | Al Ittihad | 287 | نعم |
 | ROSHN | Fábio Henrique Fabinho | Al Ittihad | 289 | نعم |
-| ROSHN | Suhaib Abdulrahman Hamzah Al Hawsawi | Al Ittihad | 716 | نعم |
 | ROSHN | Mohammed Al Abdullah | Al Khaleej | 310 | نعم |
 | ROSHN | Faisal Al Bakr | Al Khaleej | 311 | نعم |
 | ROSHN | Abdulmajeed Al Khathami | Al Khaleej | 312 | نعم |
