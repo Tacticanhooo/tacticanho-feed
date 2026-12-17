@@ -84,7 +84,7 @@
 - **Everton | Beto** (مصاب/موقوف, احتمال=0%) — Has joined Fiorentina permanently (2026-12-17)
 - **Fulham | Lecomte** (مصاب/موقوف, احتمال=0%) — Achilles injury - Unknown return date (2026-12-17)
 - **Fulham | McNally** (مصاب/موقوف, احتمال=0%) — Has joined York City on loan for the rest of the season (2026-12-17)
-- **Fulham | Smith Rowe** (مصاب/موقوف, احتمال=0%) — Hip injury - Unknown return date (2026-12-17)
+- **Fulham | Smith Rowe** (مصاب/موقوف, احتمال=0%) — Hip injury - Expected back 26 Dec (2026-12-17)
 - **Fulham | Bobb** (مصاب/موقوف, احتمال=0%) — Groin injury - Expected back 16 Jan (2026-12-17)
 - **Fulham | King** (مصاب/موقوف, احتمال=0%) — Ankle injury - Expected back 16 Jan (2026-12-17)
 - **Fulham | Sessegnon** (مصاب/موقوف, احتمال=0%) — Thigh injury - Unknown return date (2026-12-17)
