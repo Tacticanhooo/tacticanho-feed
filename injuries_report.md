@@ -200,8 +200,9 @@
 - **Sunderland | Sadiki** (مشكوك, احتمال=75%) — Calf injury - 75% chance of playing (2026-12-17)
 - **Sunderland | Adingra** (مصاب/موقوف, احتمال=0%) — Has joined Ajax on loan for the rest of the season (2026-12-17)
 - **Sunderland | Mundle** (مصاب/موقوف, احتمال=0%) — Knee injury - Expected back 2 Jan (2026-12-17)
-- **Sunderland | Talbi** (مشكوك, احتمال=75%) — Hamstring injury - 75% chance of playing (2026-12-17)
-- **Sunderland | Isidor** (مشكوك, احتمال=75%) — Hamstring injury - 75% chance of playing (2026-12-17)
+- **Sunderland | Rigg** (مشكوك, احتمال=75%) — Unspecified injury - 75% chance of playing (2026-12-17)
+- **Sunderland | Talbi** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Expected back 16 Jan (2026-12-17)
+- **Sunderland | Isidor** (مشكوك, احتمال=50%) — Hamstring injury - 50% chance of playing (2026-12-17)
 - **Sunderland | Browne** (مصاب/موقوف, احتمال=0%) — Ankle injury - Unknown return date (2026-12-17)
 
 ## ROSHN
