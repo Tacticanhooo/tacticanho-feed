@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-20 19:46 بتوقيت القاهرة (استغرق 149 ثانية)
+- **آخر تشغيل:** 2026-12-21 00:32 بتوقيت القاهرة (استغرق 93 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 158 | 158 | 0 | 683 | تم بنجاح |
+| EPL | 159 | 159 | 0 | 686 | تم بنجاح |
 | ROSHN | 142 | 142 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 839
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -88,6 +88,7 @@
 | EPL | Joél Drakes-Thomas | Crystal Palace | 221 | نعم |
 | EPL | Christantus Uche | Crystal Palace | 225 | نعم |
 | EPL | Remi Matthews | Crystal Palace | 555 | نعم |
+| EPL | Lucca Benetton | Crystal Palace | 686 | نعم |
 | EPL | Mark Travers | Everton | 227 | نعم |
 | EPL | Tom King | Everton | 228 | نعم |
 | EPL | Nathan Patterson | Everton | 234 | نعم |
@@ -177,6 +178,7 @@
 | EPL | Tyler Fletcher | Manchester United | 438 | نعم |
 | EPL | Chido Obi | Manchester United | 441 | نعم |
 | EPL | Daniel Armer | Manchester United | 683 | نعم |
+| EPL | Reece Munro | Manchester United | 684 | نعم |
 | EPL | Nick Pope | Newcastle United | 442 | نعم |
 | EPL | Mark Gillespie | Newcastle United | 443 | نعم |
 | EPL | Ewen Jaouen | Newcastle United | 444 | نعم |
@@ -219,6 +221,7 @@
 | EPL | Arthur Masuaku | Sunderland | 540 | نعم |
 | EPL | Simon Adingra | Sunderland | 546 | نعم |
 | EPL | Jenson Jones | Sunderland | 677 | نعم |
+| EPL | Jack Whittaker | Sunderland | 685 | نعم |
 | ROSHN | Bello Suleiman | Al Ahli | 93 | نعم |
 | ROSHN | Ibrahim Montasser Azzam | Al Ahli | 95 | نعم |
 | ROSHN | Matteo Dams | Al Ahli | 96 | نعم |
@@ -852,6 +855,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 683 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 683 → 686 (+3 / -0) — أُضيف: Munro (Man Utd) [id:684], Whittaker (Sunderland) [id:685], Benetton (Crystal Palace) [id:686]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).

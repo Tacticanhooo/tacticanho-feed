@@ -66,6 +66,7 @@
 - **Coventry City | Markelo** (مصاب/موقوف, احتمال=0%) — Has joined Shabab Al-Ahli Dubai permanently (2026-12-20)
 - **Coventry City | Bassette** (مصاب/موقوف, احتمال=0%) — Has joined KVC Westerlo on loan for the rest of the season (2026-12-20)
 - **Coventry City | Awoniyi** (مصاب/موقوف, احتمال=0%) — Ankle injury - Unknown return date (2026-12-20)
+- **Crystal Palace | Canvot** (مشكوك, احتمال=75%) — Illness - 75% chance of playing (2026-12-20)
 - **Crystal Palace | Mitchell** (مشكوك, احتمال=25%) — Knee injury - 25% chance of playing (2026-12-20)
 - **Crystal Palace | Sosa** (مصاب/موقوف, احتمال=0%) — Has joined FC Cologne on loan for the rest of the season (2026-12-20)
 - **Crystal Palace | Chadi Riad** (مصاب/موقوف, احتمال=0%) — Knee injury - Unknown return date (2026-12-20)
