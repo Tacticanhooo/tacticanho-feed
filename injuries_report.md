@@ -26,7 +26,7 @@
 - **AFC Bournemouth | Enes Ünal** (مصاب/موقوف, احتمال=0%) — Has joined Getafe permanently (2026-12-23)
 - **AFC Bournemouth | Sanchez** (مصاب/موقوف, احتمال=0%) — Ankle injury - Unknown return date (2026-12-23)
 - **Brentford | Kelleher** (مصاب/موقوف, احتمال=0%) — Suspended until 30 Dec (2026-12-23)
-- **Brentford | Collins** (مصاب/موقوف, احتمال=0%) — Knee injury - Expected back 26 Dec (2026-12-23)
+- **Brentford | Collins** (مصاب/موقوف, احتمال=0%) — Knee injury - Unknown return date (2026-12-23)
 - **Brentford | Henry** (مصاب/موقوف, احتمال=0%) — Hip injury - Unknown return date (2026-12-23)
 - **Brentford | Hickey** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Unknown return date (2026-12-23)
 - **Brentford | Schuster** (مصاب/موقوف, احتمال=0%) — Ankle injury - Unknown return date (2026-12-23)
