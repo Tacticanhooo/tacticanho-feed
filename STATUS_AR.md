@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-26 20:06 بتوقيت القاهرة (استغرق 133 ثانية)
+- **آخر تشغيل:** 2026-12-27 00:53 بتوقيت القاهرة (استغرق 158 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 165 | 165 | 0 | 686 | تم بنجاح |
+| EPL | 167 | 167 | 0 | 689 | تم بنجاح |
 | ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 839
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -135,6 +135,7 @@
 | EPL | Alfie Cresswell | Leeds United | 604 | نعم |
 | EPL | Alex Cairns | Leeds United | 625 | نعم |
 | EPL | Michael Zetterer | Leeds United | 629 | نعم |
+| EPL | Callum Mills | Leeds United | 687 | نعم |
 | EPL | Giorgi Mamardashvili | Liverpool | 351 | نعم |
 | EPL | Freddie Woodman | Liverpool | 352 | نعم |
 | EPL | Armin Pecsi | Liverpool | 353 | نعم |
@@ -152,6 +153,7 @@
 | EPL | Harvey Elliott | Liverpool | 383 | نعم |
 | EPL | Luke Chambers | Liverpool | 678 | نعم |
 | EPL | Talla Ndiaye | Liverpool | 682 | نعم |
+| EPL | Will Wright | Liverpool | 688 | نعم |
 | EPL | Marcus Bettinelli | Manchester City | 386 | نعم |
 | EPL | Rayan Aït-Nouri | Manchester City | 392 | نعم |
 | EPL | Max Alleyne | Manchester City | 394 | نعم |
@@ -212,6 +214,7 @@
 | EPL | Callum Olusesi | Tottenham Hotspur | 524 | نعم |
 | EPL | Dane Scarlett | Tottenham Hotspur | 528 | نعم |
 | EPL | Luca Gunter | Tottenham Hotspur | 671 | نعم |
+| EPL | Jacob Knightbridge | Tottenham Hotspur | 689 | نعم |
 | EPL | Anthony Patterson | Sunderland | 530 | نعم |
 | EPL | Jenson Seelt | Sunderland | 537 | نعم |
 | EPL | Leo Fuhr Hjelde | Sunderland | 538 | نعم |
@@ -852,6 +855,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 686 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 686 → 689 (+3 / -0) — أُضيف: Mills (Leeds) [id:687], Wright (Liverpool) [id:688], Knightbridge (Spurs) [id:689]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).
