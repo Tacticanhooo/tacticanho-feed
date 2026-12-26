@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-26 17:33 بتوقيت القاهرة (استغرق 339 ثانية)
+- **آخر تشغيل:** 2026-12-26 20:06 بتوقيت القاهرة (استغرق 133 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 161 | 161 | 0 | 686 | تم بنجاح |
+| EPL | 165 | 165 | 0 | 686 | تم بنجاح |
 | ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 839
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -39,9 +39,7 @@
 | EPL | Antoni Milambo | Brentford | 99 | نعم |
 | EPL | Josh Dasilva | Brentford | 103 | نعم |
 | EPL | Kaye Furo | Brentford | 107 | نعم |
-| EPL | Gustavo Nunes Fernandes Gomes | Brentford | 657 | نعم |
 | EPL | Benjamin Fredrick | Brentford | 660 | نعم |
-| EPL | Ellery Balcombe | Brentford | 661 | نعم |
 | EPL | Jason Steele | Brighton & Hove Albion | 111 | نعم |
 | EPL | Diego Coppola | Brighton & Hove Albion | 117 | نعم |
 | EPL | Igor Julio dos Santos de Paulo | Brighton & Hove Albion | 118 | نعم |
@@ -96,7 +94,6 @@
 | EPL | Braiden Graham | Everton | 654 | نعم |
 | EPL | George Pickford | Everton | 676 | نعم |
 | EPL | Alfie McNally | Fulham | 252 | نعم |
-| EPL | Harrison Reed | Fulham | 270 | نعم |
 | EPL | Jonah Kusi-Asare | Fulham | 272 | نعم |
 | EPL | Luc De Fougerolles | Fulham | 610 | نعم |
 | EPL | Dino Kaiser | Fulham | 674 | نعم |
