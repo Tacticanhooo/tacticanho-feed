@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-27 20:30 بتوقيت القاهرة (استغرق 113 ثانية)
+- **آخر تشغيل:** 2026-12-28 00:05 بتوقيت القاهرة (استغرق 101 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 168 | 168 | 0 | 689 | تم بنجاح |
+| EPL | 170 | 170 | 0 | 691 | تم بنجاح |
 | ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 844
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -63,6 +63,7 @@
 | EPL | Aaron Anselmino | Chelsea | 561 | نعم |
 | EPL | Teddy Sharman-Lowe | Chelsea | 669 | نعم |
 | EPL | Olutayo Subuloye | Chelsea | 670 | نعم |
+| EPL | Reggie Watson | Chelsea | 690 | نعم |
 | EPL | Oliver Dovin | Coventry City | 171 | نعم |
 | EPL | Ben Wilson | Coventry City | 172 | نعم |
 | EPL | Liam Kitching | Coventry City | 174 | نعم |
@@ -87,6 +88,7 @@
 | EPL | Christantus Uche | Crystal Palace | 225 | نعم |
 | EPL | Remi Matthews | Crystal Palace | 555 | نعم |
 | EPL | Lucca Benetton | Crystal Palace | 686 | نعم |
+| EPL | Dean Benamar | Crystal Palace | 691 | نعم |
 | EPL | Mark Travers | Everton | 227 | نعم |
 | EPL | Tom King | Everton | 228 | نعم |
 | EPL | Nathan Patterson | Everton | 234 | نعم |
@@ -855,6 +857,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 689 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 689 → 691 (+2 / -0) — أُضيف: Watson (Chelsea) [id:690], Benamar (Crystal Palace) [id:691]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).

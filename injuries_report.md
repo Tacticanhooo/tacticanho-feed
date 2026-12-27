@@ -156,6 +156,7 @@
 - **Manchester City | Monga** (مصاب/موقوف, احتمال=0%) — Has joined Swansea City on loan for the rest of the season (2026-12-27)
 - **Manchester United | Baleba** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Expected back 1 Feb (2026-12-27)
 - **Manchester United | Bayindir** (مصاب/موقوف, احتمال=0%) — Has joined Celta Vigo on loan for the rest of the season (2026-12-27)
+- **Manchester United | Dorgu** (مشكوك, احتمال=75%) — Knock - 75% chance of playing (2026-12-27)
 - **Manchester United | De Ligt** (مشكوك, احتمال=25%) — Unspecified injury - 25% chance of playing (2026-12-27)
 - **Manchester United | Martinez** (مشكوك, احتمال=50%) — Unspecified injury - 50% chance of playing (2026-12-27)
 - **Manchester United | Yoro** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Unknown return date (2026-12-27)
