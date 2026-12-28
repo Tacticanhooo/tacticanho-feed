@@ -181,7 +181,6 @@
 - **Nottingham Forest | Bindon** (مصاب/موقوف, احتمال=0%) — Has joined Charlton Athletic on loan for the rest of the season (2026-12-28)
 - **Nottingham Forest | Hutchinson** (مصاب/موقوف, احتمال=0%) — Has joined AC Milan on loan for the rest of the season (2026-12-28)
 - **Nottingham Forest | Bakwa** (مصاب/موقوف, احتمال=0%) — Has joined Lille on loan for the rest of the season (2026-12-28)
-- **Nottingham Forest | Dominguez** (مشكوك, احتمال=75%) — Muscular injury - 75% chance of playing (2026-12-28)
 - **Nottingham Forest | Wood** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Expected back 5 Jan (2026-12-28)
 - **Nottingham Forest | Schlager** (مشكوك, احتمال=75%) — Knee injury - 75% chance of playing (2026-12-28)
 - **Tottenham Hotspur | Tosin** (مصاب/موقوف, احتمال=0%) — Calf injury - Expected back 6 Jan (2026-12-28)
