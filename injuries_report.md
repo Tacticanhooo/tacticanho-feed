@@ -186,7 +186,7 @@
 - **Tottenham Hotspur | Tosin** (مصاب/موقوف, احتمال=0%) — Calf injury - Expected back 6 Jan (2026-12-29)
 - **Tottenham Hotspur | Sávio** (مصاب/موقوف, احتمال=0%) — Hamstring injury - Unknown return date (2026-12-29)
 - **Tottenham Hotspur | Vicario** (مصاب/موقوف, احتمال=0%) — Has joined Juventus on loan for the rest of the season (2026-12-29)
-- **Tottenham Hotspur | Dubravka** (مصاب/موقوف, احتمال=0%) — Unspecified injury - Expected back 3 Jan (2026-12-29)
+- **Tottenham Hotspur | Dubravka** (مصاب/موقوف, احتمال=0%) — Knee injury - Expected back 3 Jan (2026-12-29)
 - **Tottenham Hotspur | Romero** (مصاب/موقوف, احتمال=0%) — Has joined Atletico Madrid permanently (2026-12-29)
 - **Tottenham Hotspur | Spence** (مصاب/موقوف, احتمال=0%) — Has joined Internazionale permanently (2026-12-29)
 - **Tottenham Hotspur | Phillips** (مصاب/موقوف, احتمال=0%) — Has joined Middlesbrough permanently (2026-12-29)
