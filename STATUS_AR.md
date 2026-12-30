@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-29 19:13 بتوقيت القاهرة (استغرق 72 ثانية)
+- **آخر تشغيل:** 2026-12-30 02:50 بتوقيت القاهرة (استغرق 108 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 170 | 170 | 0 | 691 | تم بنجاح |
+| EPL | 173 | 173 | 0 | 692 | تم بنجاح |
 | ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 844
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 843
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -104,7 +104,6 @@
 | EPL | Jack Butland | Hull City | 274 | نعم |
 | EPL | Harvey Cartwright | Hull City | 275 | نعم |
 | EPL | Thimothée Lo-Tutala | Hull City | 276 | نعم |
-| EPL | Charlie Hughes | Hull City | 278 | نعم |
 | EPL | Matty Jacob | Hull City | 283 | نعم |
 | EPL | Cathal McCarthy | Hull City | 284 | نعم |
 | EPL | Kieran Dowell | Hull City | 288 | نعم |
@@ -116,6 +115,7 @@
 | EPL | Darko Gyabi | Hull City | 297 | نعم |
 | EPL | Enis Destan | Hull City | 298 | نعم |
 | EPL | Mason Burstow | Hull City | 299 | نعم |
+| EPL | Ben Robinson | Hull City | 692 | نعم |
 | EPL | Alex Palmer | Ipswich Town | 301 | نعم |
 | EPL | David Button | Ipswich Town | 302 | نعم |
 | EPL | Ben Johnson | Ipswich Town | 307 | نعم |
@@ -165,7 +165,6 @@
 | EPL | Kalvin Phillips | Manchester City | 408 | نعم |
 | EPL | Divine Mukasa | Manchester City | 409 | نعم |
 | EPL | Jeremy Monga | Manchester City | 410 | نعم |
-| EPL | Gerónimo Rulli | Manchester City | 587 | نعم |
 | EPL | Floyd Samba | Manchester City | 653 | نعم |
 | EPL | Karl Darlow | Manchester United | 325 | نعم |
 | EPL | Altay Bayındır | Manchester United | 413 | نعم |
@@ -857,6 +856,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 691 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 691 → 692 (+1 / -0) — أُضيف: Robinson (Hull City) [id:692]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).
