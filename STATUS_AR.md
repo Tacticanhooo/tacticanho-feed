@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-30 22:16 بتوقيت القاهرة (استغرق 111 ثانية)
+- **آخر تشغيل:** 2026-12-31 02:32 بتوقيت القاهرة (استغرق 131 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
-| EPL | 173 | 173 | 0 | 692 | تم بنجاح |
+| EPL | 180 | 180 | 0 | 695 | تم بنجاح |
 | ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 843
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -56,7 +56,6 @@
 | EPL | Trevoh Chalobah | Chelsea | 143 | نعم |
 | EPL | Benoît Badiashile Mukinayi | Chelsea | 146 | نعم |
 | EPL | Mamadou Sarr | Chelsea | 150 | نعم |
-| EPL | Jamie Bynoe-Gittens | Chelsea | 158 | نعم |
 | EPL | Dário Luís Essugo | Chelsea | 163 | نعم |
 | EPL | Marc Guiu Paz | Chelsea | 168 | نعم |
 | EPL | Shumaira Mheuka | Chelsea | 169 | نعم |
@@ -145,7 +144,6 @@
 | EPL | Harvey Davies | Liverpool | 355 | نعم |
 | EPL | Conor Bradley | Liverpool | 360 | نعم |
 | EPL | Wellity Lucky | Liverpool | 361 | نعم |
-| EPL | Giovanni Leoni | Liverpool | 363 | نعم |
 | EPL | Calvin Ramsay | Liverpool | 365 | نعم |
 | EPL | Curtis Jones | Liverpool | 373 | نعم |
 | EPL | Endo Wataru | Liverpool | 374 | نعم |
@@ -175,7 +173,6 @@
 | EPL | Jack Fletcher | Manchester United | 434 | نعم |
 | EPL | Toby Collyer | Manchester United | 436 | نعم |
 | EPL | Bendito Mantato | Manchester United | 437 | نعم |
-| EPL | Tyler Fletcher | Manchester United | 438 | نعم |
 | EPL | Chido Obi | Manchester United | 441 | نعم |
 | EPL | Daniel Armer | Manchester United | 683 | نعم |
 | EPL | Reece Munro | Manchester United | 684 | نعم |
@@ -223,6 +220,8 @@
 | EPL | Simon Adingra | Sunderland | 546 | نعم |
 | EPL | Jenson Jones | Sunderland | 677 | نعم |
 | EPL | Jack Whittaker | Sunderland | 685 | نعم |
+| EPL | Ben Kindon | Sunderland | 694 | نعم |
+| EPL | Felix Scott | Sunderland | 695 | نعم |
 | ROSHN | Bello Suleiman | Al Ahli | 93 | نعم |
 | ROSHN | Ibrahim Montasser Azzam | Al Ahli | 95 | نعم |
 | ROSHN | Matteo Dams | Al Ahli | 96 | نعم |
@@ -856,6 +855,6 @@
 | UCL | Gonçalo Ribeiro | FC Porto | 250169106 | نعم |
 
 ## تغييرات القائمة الرسمية (`official_players`)
-- **EPL**: 692 لاعب رسمي (لا يوجد تغيير: +0 / -0).
+- **EPL**: 692 → 695 (+3 / -0) — أُضيف: Ezenwata (Chelsea) [id:693], Kindon (Sunderland) [id:694], Scott (Sunderland) [id:695]
 - **ROSHN**: 719 لاعب رسمي (لا يوجد تغيير: +0 / -0).
 - **UCL**: 1177 لاعب رسمي (لا يوجد تغيير: +0 / -0).
