@@ -1,14 +1,14 @@
 # حالة التحديث التلقائي — تاكتيكانهو
-- **آخر تشغيل:** 2026-12-31 15:46 بتوقيت القاهرة (استغرق 85 ثانية)
+- **آخر تشغيل:** 2026-12-31 19:40 بتوقيت القاهرة (استغرق 760 ثانية)
 - **الحالة العامة:** ✅ مكتمل بالكامل
 
 | البطولة | إجمالي المنتهي | المحفوظ بالذاكرة | المتبقي للسحب | لاعبو الرسمي | ملاحظات |
 |---|---:|---:|---:|---:|---|
 | EPL | 180 | 180 | 0 | 695 | تم بنجاح |
-| ROSHN | 144 | 144 | 0 | 719 | تم بنجاح |
+| ROSHN | 146 | 146 | 0 | 719 | تم بنجاح |
 | UCL | 108 | 108 | 0 | 1177 | تم بنجاح |
 
-## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 842
+## اللاعبون بدون صفوف مباريات (`player_match = 0`) — الإجمالي: 839
 | البطولة | اللاعب | الفريق | official_id | placeholder |
 |---|---|---|---|---|
 | EPL | Illan Meslier | Arsenal | 3 | نعم |
@@ -34,7 +34,6 @@
 | EPL | Veljko Milosavljevic | AFC Bournemouth | 63 | نعم |
 | EPL | Julián Araujo Zúñiga | AFC Bournemouth | 65 | نعم |
 | EPL | Enes Ünal | AFC Bournemouth | 80 | نعم |
-| EPL | Michele Di Gregorio | AFC Bournemouth | 615 | نعم |
 | EPL | Kim Ji-soo | Brentford | 92 | نعم |
 | EPL | Antoni Milambo | Brentford | 99 | نعم |
 | EPL | Josh Dasilva | Brentford | 103 | نعم |
@@ -137,7 +136,6 @@
 | EPL | Alex Cairns | Leeds United | 625 | نعم |
 | EPL | Michael Zetterer | Leeds United | 629 | نعم |
 | EPL | Callum Mills | Leeds United | 687 | نعم |
-| EPL | Giorgi Mamardashvili | Liverpool | 351 | نعم |
 | EPL | Freddie Woodman | Liverpool | 352 | نعم |
 | EPL | Armin Pecsi | Liverpool | 353 | نعم |
 | EPL | Vitezslav Jaros | Liverpool | 354 | نعم |
@@ -398,7 +396,6 @@
 | ROSHN | Abdullah bin Hassan Al Ajyan | Al Kholood | 508 | نعم |
 | ROSHN | Adam Berry | Al Kholood | 509 | نعم |
 | ROSHN | Salman Ali Al Mosawa | Al Kholood | 510 | نعم |
-| ROSHN | Rakan Jaman | Al Kholood | 511 | نعم |
 | ROSHN | Ramiro Enrique | Al Kholood | 521 | نعم |
 | ROSHN | Mohammed bin Mazed bin Mufreh Al Shammari | Al Kholood | 694 | نعم |
 | ROSHN | Khalid Al Rammah | Neom SC | 154 | نعم |
